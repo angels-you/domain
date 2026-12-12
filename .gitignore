@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+
+# Built binary
+/domain
+
+# Generated keys and setup files
+/test/
+*.key
+*.pub
+*.dkim
+*.helo
+*.help
+
+# Internal instructions and notes
+/architecture.md
+/code.md
+/rules.md
+/style.md
+/docs/
+.claude/
