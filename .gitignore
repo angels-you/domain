@@ -4,13 +4,8 @@
 # Built binary
 /domain
 
-# Generated keys and setup files
+# Generated domain files (contain private keys)
 /test/
-*.key
-*.pub
-*.dkim
-*.helo
-*.help
 
 # Internal instructions and notes
 /architecture.md
